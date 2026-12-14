@@ -1,0 +1,4 @@
+enter username
+enter password
+click on login button
+https://www.saucedemo.com/inventory.html

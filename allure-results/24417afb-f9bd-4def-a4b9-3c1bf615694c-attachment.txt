@@ -1,0 +1,7 @@
+Website is loaded successfully
+Home page is visible
+Signup / Login page is visible
+Enter user name
+Enter the email address
+Signup
+Error message is visible

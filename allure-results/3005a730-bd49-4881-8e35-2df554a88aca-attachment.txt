@@ -1,0 +1,5 @@
+Home page is visible
+Navigated to Login/Signup page
+Entered incorrect email and password
+Clicked login button
+Error message is visible: Your email or password is incorrect!

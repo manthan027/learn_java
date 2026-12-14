@@ -1,0 +1,5 @@
+Home page is visible
+Signup / Login page is clickable
+Email id is entered successfully
+Password is entered successfully
+click login button

@@ -1,0 +1,7 @@
+Page loaded demoqa website
+Enter username
+Enter the email
+Enter the address
+Enter the permanent address
+Submit button clicked
+https://demoqa.com/text-box

@@ -1,0 +1,9 @@
+Enter first name
+Enter last name
+Enter email id
+Enter phone number
+Enter password
+Enter password confirm
+Select radio button
+Title is visible
+Terms and conditions

@@ -1,0 +1,9 @@
+Home page is visible
+Contact us link is clickable
+Contact us page is loaded successfully
+Enter the name
+Enter the email address
+Enter the subject
+Enter the message
+upload file
+submit

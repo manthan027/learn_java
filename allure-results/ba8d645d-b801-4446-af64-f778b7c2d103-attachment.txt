@@ -1,0 +1,7 @@
+Login or signup page opened successfully
+Signup page is visible
+Enter email successfully
+Enter password successfully
+Signup successfully
+Enter date
+Select month

@@ -1,0 +1,5 @@
+Navigated to the login page successfully
+Username filled successfully
+Password filled successfully
+Submit button clicked successfully
+Error message displayed: Your email, password, IP address or location did not match
